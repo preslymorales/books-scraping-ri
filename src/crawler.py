@@ -74,3 +74,14 @@ def recorrer_catalogo(url_inicial, obtener_html):
         "duplicados": duplicados,
         "errores": errores
     }
+
+import time
+import requests
+
+def obtener_html_http(url):
+    time.sleep(1)
+
+    respuesta = requests.get(url, timeout=20)
+    respuesta.raise_for_status()
+
+    return respuesta.content
