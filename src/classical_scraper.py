@@ -70,10 +70,28 @@ def extraer_libro(html, doc_id, source_url):
         int(coincidencia.group(1)) if coincidencia else None
     )
 
-    # Descripción
+    # Descripción completa
     seccion = soup.find("div", id="product_description")
-    parrafo = seccion.find_next_sibling("p") if seccion else None
-    description = texto(parrafo)
+    parrafos = []
+
+    if seccion:
+        parrafos.extend(
+            p.get_text(" ", strip=True)
+            for p in seccion.find_all("p")
+        )
+
+        for elemento in seccion.next_siblings:
+            if getattr(elemento, "name", None) is None:
+                continue
+
+            if elemento.name != "p":
+                break
+
+            parrafos.append(elemento.get_text(" ", strip=True))
+
+    description = "\n\n".join(
+        p for p in parrafos if p
+    ) or None
 
     # URL de portada
     imagen = soup.select_one("div.item.active img")

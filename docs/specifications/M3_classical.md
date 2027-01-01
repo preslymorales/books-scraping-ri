@@ -51,6 +51,14 @@ Extraer atributos de las fichas HTML mediante selectores y reglas deterministas.
 - Texto Unicode.
 - Cambios de estructura HTML.
 
+## Correcciones tras la revisión
+
+- Se extraen todos los párrafos consecutivos de la descripción.
+- Se detectan UPC duplicados y se registran en duplicate_upcs.csv.
+- Se conservan todos los documentos con UPC repetidos.
+- Se utiliza crawl_log.csv para verificar la adquisición y el SHA-256.
+- Los doc_id duplicados del manifiesto detienen el procesamiento.
+
 ## Responsables
 - Desarrollo — integrante A.
 - Revisión — integrante B, pendiente.
