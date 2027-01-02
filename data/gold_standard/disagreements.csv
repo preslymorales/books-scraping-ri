@@ -1,0 +1,19 @@
+doc_id,field,annotator_value,reviewer_value,resolved_value,reason,reviewer
+06cfe5a8ad094770b0661cef11f06ed81c6ebf875cb54224394d5610fa6a8294,price,-,21.14,El html muestra precio,Presly
+06cfe5a8ad094770b0661cef11f06ed81c6ebf875cb54224394d5610fa6a8294,currency,-,GBP,El html muestra moneda,Presly
+06cfe5a8ad094770b0661cef11f06ed81c6ebf875cb54224394d5610fa6a8294,rating,-,1,El html muestra rating,Presly
+06cfe5a8ad094770b0661cef11f06ed81c6ebf875cb54224394d5610fa6a8294,available_stock,-,3,El html muestra stock,Presly
+06cfe5a8ad094770b0661cef11f06ed81c6ebf875cb54224394d5610fa6a8294,image_url,-,https://books.toscrape.com/media/cache/7d/9b/7d9ba3173dcc0194ec63f9c77d0763cb.jpg,El html muestra link,Presly
+07248e69e77192fa4455068cb0b28ae3656833b47aa8a8f76851b44597133fb7,price,-,43.87,El html muestra precio,Presly
+07248e69e77192fa4455068cb0b28ae3656833b47aa8a8f76851b44597133fb7,currency,-,GBP,El html muestra moneda,Presly
+07248e69e77192fa4455068cb0b28ae3656833b47aa8a8f76851b44597133fb7,rating,-,3,El html muestra rating,Presly
+07248e69e77192fa4455068cb0b28ae3656833b47aa8a8f76851b44597133fb7,available_stock,-,3,El html muestra stock,Presly
+07248e69e77192fa4455068cb0b28ae3656833b47aa8a8f76851b44597133fb7,image_url,-,https://books.toscrape.com/media/cache/8e/5a/8e5a6639c7e2f9b59ff15f04a3b055e1.jpg,El html muestra link,Presly
+40dc5861540bf750d511aea0ab0c20b2252ac75920ebea83d953e924cfa8c069,price,-,12.75,El html muestra precio,Presly
+40dc5861540bf750d511aea0ab0c20b2252ac75920ebea83d953e924cfa8c069,currency,-,GBP,El html muestra moneda,Presly
+40dc5861540bf750d511aea0ab0c20b2252ac75920ebea83d953e924cfa8c069,rating,-,4,El html muestra rating,Presly
+40dc5861540bf750d511aea0ab0c20b2252ac75920ebea83d953e924cfa8c069,available_stock,-,4,El html muestra stock,Presly
+40dc5861540bf750d511aea0ab0c20b2252ac75920ebea83d953e924cfa8c069,image_url,-,https://books.toscrape.com/media/cache/b8/84/b8843e0c3fbadb1682b095c99eda7f7a.jpg,El html muestra link,Presly
+
+
+
