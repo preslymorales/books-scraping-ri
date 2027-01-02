@@ -99,6 +99,12 @@ def procesar_manifiesto(
         if r["book_id"] and conteo[r["book_id"]] > 1
     ]
 
+    for duplicado in duplicados:
+        errores.append({
+            "doc_id": duplicado["doc_id"],
+            "campo": "book_id",
+            "error": "UPC duplicado"
+        })
     salida = Path(carpeta_salida)
     salida.mkdir(parents=True, exist_ok=True)
 

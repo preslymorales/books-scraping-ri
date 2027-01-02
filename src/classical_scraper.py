@@ -89,8 +89,8 @@ def extraer_libro(html, doc_id, source_url):
 
             parrafos.append(elemento.get_text(" ", strip=True))
 
-    description = "\n\n".join(
-        p for p in parrafos if p
+    description = " ".join(
+    p for p in parrafos if p
     ) or None
 
     # URL de portada
